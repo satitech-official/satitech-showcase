@@ -74,9 +74,9 @@ function Core({ paused, reducedMotion }) {
           <meshBasicMaterial color="#f5f5ef" transparent opacity={0.52} />
         </mesh>
         <Html transform center distanceFactor={6.2} position={[0, 0, 1.38]}>
-          <div className="orbit-brand-face" aria-label="Sati Tech brand core">
+          <div className="orbit-brand-face" aria-label="Maa Sati Tech brand core">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/sati-tech-logo.jpeg" alt="Sati Tech logo" />
+            <img src="/brand/maa-sati-tech.png" alt="Maa Sati Tech logo" />
           </div>
         </Html>
       </Float>
@@ -110,7 +110,7 @@ function ProjectSatellite({ project, position, index, paused, reducedMotion }) {
       <Html transform center distanceFactor={7.7} position={[0, -0.02, 0.09]}>
         <div className="orbit-project-card" aria-hidden="true">
           <span>0{index + 1} / {project?.industry || "Digital"}</span>
-          <strong>{project?.title || "Sati Tech project"}</strong>
+          <strong>{project?.title || "Maa Sati Tech project"}</strong>
           <small>{project?.technologies?.[0] || project?.language || "Web experience"}</small>
         </div>
       </Html>
@@ -153,7 +153,7 @@ export function SceneFallback({ projects = [] }) {
       <div className="orbit-fallback-ring" />
       <div className="orbit-fallback-core">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/sati-tech-logo.jpeg" alt="Sati Tech logo" />
+        <img src="/brand/maa-sati-tech.png" alt="Maa Sati Tech logo" />
       </div>
       {projects.slice(0, 3).map((project, index) => (
         <div key={project.id || project.repoName || index} className={`orbit-fallback-card orbit-fallback-card-${index + 1}`}>

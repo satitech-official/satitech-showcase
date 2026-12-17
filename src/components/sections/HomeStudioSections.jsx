@@ -18,14 +18,14 @@ export function AboutStudio() {
     <section id="about" className="section-shell py-16 sm:py-24">
       <div className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
         <div className="rounded-[2rem] border border-black/10 bg-white p-5 shadow-[0_22px_80px_rgba(21,21,21,0.07)] sm:rounded-[3rem] sm:p-8">
-          <p className="text-xs font-black uppercase tracking-[0.22em] text-[#4C5CFF]">About Sati Tech</p>
+          <p className="text-xs font-black uppercase tracking-[0.22em] text-[#4C5CFF]">About Maa Sati Tech</p>
           <h2 className="mt-4 text-[clamp(3rem,9vw,8rem)] font-black uppercase leading-[0.76] tracking-[-0.13em] text-neutral-950">
             Not just<br />websites.<br /><span className="editorial-serif font-normal normal-case tracking-[-0.06em] text-[#4C5CFF]">Digital</span><br />business<br />systems.
           </h2>
         </div>
         <div className="grid gap-5">
           <p className="text-[clamp(1.35rem,3vw,2.4rem)] font-black leading-[1.02] tracking-[-0.055em] text-neutral-950">
-            Sati Tech helps businesses move from “we need a website” to a sharper digital presence that explains, sells and supports growth.
+            Maa Sati Tech helps businesses move from “we need a website” to a sharper digital presence that explains, sells and supports growth.
           </p>
           <p className="text-base leading-8 text-neutral-600">
             Based on the verified company positioning, the studio works across business websites, e-commerce stores, landing pages, SEO-ready structures, UI/UX design and website support. The work is built mobile-first, designed for trust, and shaped around practical business actions like enquiries, bookings, product discovery and WhatsApp conversations.
@@ -153,11 +153,11 @@ export function ProjectWall({ projects }) {
 
 export function ServicesAccordion() {
   const [active, setActive] = useState(siteConfig.services[0]);
-  const message = `Hello Sati Tech, I'm interested in your ${active.title} service. I'd like to discuss my requirements.`;
+  const message = `Hello Maa Sati Tech, I'm interested in your ${active.title} service. I'd like to discuss my requirements.`;
 
   return (
     <section id="services" className="section-shell py-16 sm:py-24">
-      <SectionIntro eyebrow="Services" title="Built around business outcomes." text="Sati Tech offers verified website services across business websites, online stores, UI/UX, SEO foundations and reliable support." />
+      <SectionIntro eyebrow="Services" title="Built around business outcomes." text="Maa Sati Tech offers verified website services across business websites, online stores, UI/UX, SEO foundations and reliable support." />
       <div className="grid gap-5 lg:grid-cols-[0.92fr_1.08fr]">
         <div className="overflow-hidden rounded-[2rem] border border-black/10 bg-white">
           {siteConfig.services.map((service) => {

@@ -41,7 +41,7 @@ function OpeningLoader() {
         <motion.div
           className="premium-opening-loader"
           role="status"
-          aria-label="Loading Sati Tech"
+          aria-label="Loading Maa Sati Tech"
           initial={false}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0, transition: { duration: reduceMotion ? 0.1 : 0.28, ease: "easeOut" } }}
@@ -198,7 +198,7 @@ function CommandPalette({ open, setOpen }) {
 
   const options = useMemo(() => {
     const pages = [
-      { type: "Page", label: "Home", href: "/", icon: FileText, keywords: "studio hero sati tech" },
+      { type: "Page", label: "Home", href: "/", icon: FileText, keywords: "studio hero maa sati tech" },
       { type: "Page", label: "Work", href: "/work", icon: Briefcase, keywords: "projects portfolio explorer" },
       { type: "Page", label: "About", href: "/about", icon: FileText, keywords: "company stats support" },
       { type: "Page", label: "Services", href: "/services", icon: Wrench, keywords: "web development ecommerce seo ui ux support" },
@@ -208,10 +208,10 @@ function CommandPalette({ open, setOpen }) {
       { type: "Section", label: "Process", href: "/#process", icon: ArrowRight, keywords: "discover design develop launch support" },
       { type: "Section", label: "Capabilities", href: "/#capabilities", icon: ArrowRight, keywords: "next react tailwind gsap github" },
       { type: "External", label: "GitHub Organization", href: siteConfig.githubUrl, icon: GitHubIcon, external: true, keywords: "repositories code built in public" },
-      { type: "External", label: "Follow Sati Tech on Instagram", href: siteConfig.instagramUrl, icon: InstagramIcon, external: true, keywords: "instagram social updates work projects" },
-      { type: "External", label: "Follow Sati Tech on Facebook", href: siteConfig.facebookUrl, icon: FacebookIcon, external: true, keywords: "facebook social updates work projects" },
-      { type: "External", label: siteConfig.websiteDisplay, href: siteConfig.url, icon: Globe2, external: true, keywords: "official website sati technologies domain" },
-      { type: "External", label: "WhatsApp Sati Tech", href: createWhatsAppUrl(), icon: MessageCircle, external: true, keywords: "contact chat start project" },
+      { type: "External", label: "Follow Maa Sati Tech on Instagram", href: siteConfig.instagramUrl, icon: InstagramIcon, external: true, keywords: "instagram social updates work projects" },
+      { type: "External", label: "Follow Maa Sati Tech on Facebook", href: siteConfig.facebookUrl, icon: FacebookIcon, external: true, keywords: "facebook social updates work projects" },
+      { type: "External", label: siteConfig.websiteDisplay, href: siteConfig.url, icon: Globe2, external: true, keywords: "official website maa sati tech domain" },
+      { type: "External", label: "WhatsApp Maa Sati Tech", href: createWhatsAppUrl(), icon: MessageCircle, external: true, keywords: "contact chat start project" },
     ];
 
     const services = siteConfig.services.map((service) => ({
@@ -375,7 +375,7 @@ function FloatingSocialDock() {
         target="_blank"
         rel="noreferrer noopener"
         className="social-float grid h-12 w-12 place-items-center rounded-full border border-cyan-300/25 bg-[#071126]/90 text-cyan-200 shadow-[0_18px_60px_rgba(2,132,199,0.2)] backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-cyan-300/60 hover:bg-[#11254b]"
-        aria-label="Follow Sati Tech on Instagram"
+        aria-label="Follow Maa Sati Tech on Instagram"
         data-cursor="OPEN ↗"
       >
         <InstagramIcon className="h-5 w-5" />
@@ -385,7 +385,7 @@ function FloatingSocialDock() {
         target="_blank"
         rel="noreferrer noopener"
         className="social-float grid h-12 w-12 place-items-center rounded-full border border-blue-300/25 bg-[#071126]/90 text-blue-200 shadow-[0_18px_60px_rgba(37,99,235,0.18)] backdrop-blur-xl transition hover:-translate-y-0.5 hover:border-blue-300/60 hover:bg-[#11254b]"
-        aria-label="Follow Sati Tech on Facebook"
+        aria-label="Follow Maa Sati Tech on Facebook"
         data-cursor="OPEN ↗"
       >
         <FacebookIcon className="h-5 w-5" />

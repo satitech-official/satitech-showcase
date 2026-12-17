@@ -130,7 +130,7 @@ function ProjectPreviewLink({ project, children, className }) {
 }
 
 export function ProjectActions({ project, className, includeCaseStudy = true, includeEnquiry = true, compact = false }) {
-  const projectMessage = `Hello Sati Tech, I viewed your ${project.title} project and would like to discuss something similar for my business.`;
+  const projectMessage = `Hello Maa Sati Tech, I viewed your ${project.title} project and would like to discuss something similar for my business.`;
 
   return (
     <div className={cn("flex flex-wrap gap-2", className)}>

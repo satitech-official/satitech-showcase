@@ -81,7 +81,7 @@ function normalizeRepo(repo, index, liveUrl = "") {
   const category = inferCategory(repo, meta);
   const industry = inferIndustry(repo, meta);
   const technologies = inferTechnologies(repo, meta);
-  const description = repo.description || meta.summary || `${title} is a public project from the Sati Tech GitHub portfolio.`;
+  const description = repo.description || meta.summary || `${title} is a public project from the Maa Sati Tech GitHub portfolio.`;
   const featuredIndex = featuredOrder.indexOf(repo.name);
   const media = resolveProjectImages(repo, meta);
 
@@ -105,7 +105,7 @@ function normalizeRepo(repo, index, liveUrl = "") {
     gallery: media.gallery,
     imageSource: media.source,
     hasCustomCover: media.hasCustomCover,
-    imageAlt: `${title} project interface preview by Sati Tech`,
+    imageAlt: `${title} project interface preview by Maa Sati Tech`,
     updatedAt: repo.updated_at || repo.pushed_at || null,
     stars: repo.stargazers_count || 0,
     visibility: repo.visibility || "public",

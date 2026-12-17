@@ -5,7 +5,7 @@ import { createWhatsAppUrl, siteConfig } from "@/config/site";
 
 export const metadata = {
   title: "Contact",
-  description: "Contact Sati Tech for business websites, e-commerce stores, UI/UX, SEO-ready web experiences and support.",
+  description: "Contact Maa Sati Tech for business websites, e-commerce stores, UI/UX, SEO-ready web experiences and support.",
   alternates: { canonical: "/contact" },
 };
 

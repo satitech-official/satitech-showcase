@@ -20,7 +20,7 @@ const timelines = ["As soon as practical", "Within 1 month", "1â€“3 months", "3â
 
 function createEnquiryMessage(values) {
   return [
-    "Hello Sati Tech, I would like to discuss a project.",
+    "Hello Maa Sati Tech, I would like to discuss a project.",
     "",
     `Name: ${values.name || "Not provided"}`,
     `Business: ${values.business || "Not provided"}`,

@@ -39,7 +39,7 @@ export function WhyChooseSati() {
 
   return (
     <section className="section-shell py-16 sm:py-24">
-      <SectionIntro eyebrow="Why Sati Tech" title="A technical partner, not a page factory." text="Focused decisions, transparent delivery and digital craft designed around real business momentum." />
+      <SectionIntro eyebrow="Why Maa Sati Tech" title="A technical partner, not a page factory." text="Focused decisions, transparent delivery and digital craft designed around real business momentum." />
       <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
         {reasons.map((reason, index) => (
           <motion.article
@@ -51,7 +51,7 @@ export function WhyChooseSati() {
             transition={{ delay: index * 0.05 }}
             className="glass-panel rounded-[2rem] p-5 sm:p-6"
           >
-            <span className="font-mono text-xs font-bold tracking-[0.18em] text-cyan-300">{reason.number} / SATI</span>
+            <span className="font-mono text-xs font-bold tracking-[0.18em] text-cyan-300">{reason.number} / MAA SATI TECH</span>
             <h3 className="mt-9 text-2xl font-black uppercase leading-[0.95] tracking-[-0.06em] text-white">{reason.title}</h3>
             <p className="mt-4 text-sm leading-6 text-slate-400">{reason.text}</p>
           </motion.article>
@@ -82,7 +82,7 @@ export function CompleteProjectGallery({ projects }) {
   return (
     <section id="projects" className="section-shell scroll-mt-20 py-16 sm:py-24">
       <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
-        <SectionIntro eyebrow="Explore Projects" title="Every public build. One visual library." text="Search and filter every Sati Tech project. Each card uses its own optimized real screenshot, verified repository link and a live demo only when one is confirmed." />
+        <SectionIntro eyebrow="Explore Projects" title="Every public build. One visual library." text="Search and filter every Maa Sati Tech project. Each card uses its own optimized real screenshot, verified repository link and a live demo only when one is confirmed." />
         <div className="mb-8 rounded-full border border-cyan-300/20 bg-cyan-300/8 px-4 py-2 text-xs font-black uppercase tracking-[0.16em] text-cyan-200 sm:mb-12">{filteredProjects.length} of {projects.length} projects</div>
       </div>
       <div className="mb-8 grid gap-4 rounded-[2rem] border border-white/10 bg-[#071126]/80 p-4 sm:p-5 lg:grid-cols-[minmax(240px,0.65fr)_1fr] lg:items-center">
@@ -117,9 +117,9 @@ export function InstagramShowcase({ projects }) {
       <div className="instagram-shell overflow-hidden rounded-[2rem] p-5 sm:rounded-[3rem] sm:p-8 lg:p-10">
         <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="eyebrow-label text-fuchsia-300">Sati / Instagram</p>
+            <p className="eyebrow-label text-fuchsia-300">Maa Sati Tech / Instagram</p>
             <h2 className="display-type mt-5 max-w-5xl text-[clamp(2.7rem,8vw,7rem)] uppercase leading-[0.82] text-white">Work in pixels.<br /><span className="text-gradient-tech">Ideas in motion.</span></h2>
-            <p className="mt-5 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">A social-style edit of real Sati Tech project captures—no scraped posts, placeholders or invented campaigns.</p>
+            <p className="mt-5 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">A social-style edit of real Maa Sati Tech project captures—no scraped posts, placeholders or invented campaigns.</p>
           </div>
           <a href={siteConfig.instagramUrl} target="_blank" rel="noreferrer noopener" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-cyan-300 via-blue-500 to-violet-500 px-5 text-xs font-black uppercase tracking-[0.14em] text-[#030712] shadow-[0_0_40px_rgba(34,211,238,0.22)]" data-cursor="OPEN ↗">
             Follow @satitech.official <InstagramIcon className="h-4 w-4" />
@@ -137,7 +137,7 @@ export function InstagramShowcase({ projects }) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={viewportOnce}
               transition={{ delay: index * 0.045, duration: 0.45 }}
-              aria-label={`See ${project.title} and follow Sati Tech on Instagram`}
+              aria-label={`See ${project.title} and follow Maa Sati Tech on Instagram`}
               data-cursor="OPEN ↗"
             >
               <Image src={project.image} alt={project.imageAlt || `${project.title} project preview`} fill sizes="(max-width: 640px) 48vw, (max-width: 1024px) 46vw, 31vw" className="object-cover object-top transition duration-700 group-hover:scale-[1.035]" />

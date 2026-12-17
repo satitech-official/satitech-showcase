@@ -131,9 +131,9 @@ export function SatiSignalNetwork({ projects }) {
 
   return (
     <section className="section-shell py-16 sm:py-24" aria-labelledby="sati-signal-title">
-      <SectionIntro eyebrow="Sati signal network" title="Code connects. Ideas move. Businesses grow." text="An interactive, live-moving Sati Tech system: real project images flow through strategy, design and development into launch-ready digital experiences." />
+      <SectionIntro eyebrow="Sati signal network" title="Code connects. Ideas move. Businesses grow." text="An interactive, live-moving Maa Sati Tech system: real project images flow through strategy, design and development into launch-ready digital experiences." />
       <div className="signal-network-shell grid gap-5 rounded-[2rem] p-4 sm:rounded-[3rem] sm:p-6 lg:grid-cols-[1.12fr_0.88fr] lg:items-stretch">
-        <div className="sati-signal-network" role="group" aria-label="Interactive Sati Tech project network">
+        <div className="sati-signal-network" role="group" aria-label="Interactive Maa Sati Tech project network">
           <div className="signal-grid" aria-hidden="true" />
           <div className="signal-ring signal-ring-one" aria-hidden="true" />
           <div className="signal-ring signal-ring-two" aria-hidden="true" />
@@ -144,7 +144,7 @@ export function SatiSignalNetwork({ projects }) {
 
           <div className="signal-core">
             <span className="signal-core-pulse" aria-hidden="true" />
-            <Image src={siteConfig.logo} alt="Sati Tech signal network core" fill sizes="112px" className="object-cover" />
+            <Image src={siteConfig.logo} alt="Maa Sati Tech signal network core" fill sizes="112px" className="object-cover" />
           </div>
           <div className="signal-word signal-word-code">Code</div>
           <div className="signal-word signal-word-create">Create</div>
@@ -297,7 +297,7 @@ export function ServiceMatcher() {
     { label: "I need redesign / branding", services: ["Website Redesign", "UI / UX Design", "Digital Consulting"] },
   ];
   const [need, setNeed] = useState(needs[0]);
-  const message = `Hello Sati Tech, ${need.label}. I saw your recommended services (${need.services.join(", ")}) and would like to discuss the right direction for my business.`;
+  const message = `Hello Maa Sati Tech, ${need.label}. I saw your recommended services (${need.services.join(", ")}) and would like to discuss the right direction for my business.`;
 
   return (
     <section className="section-shell py-16 sm:py-24">

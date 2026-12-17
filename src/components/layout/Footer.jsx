@@ -8,7 +8,7 @@ import BrandMark from "@/components/brand/BrandMark";
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const whatsappHref = createWhatsAppUrl("Hello Sati Tech, I would like to discuss a new website or digital project.");
+  const whatsappHref = createWhatsAppUrl("Hello Maa Sati Tech, I would like to discuss a new website or digital project.");
 
   return (
     <footer className="premium-footer">
@@ -39,7 +39,7 @@ export default function Footer() {
         </div>
 
         <div className="premium-footer-bottom">
-          <div className="footer-wordmark" aria-label="Sati Tech">Sati <span>Tech</span></div>
+          <div className="footer-wordmark" aria-label="Maa Sati Tech">Maa Sati <span>Tech</span></div>
           <p>© {year} {siteConfig.legalName}. {siteConfig.location}</p>
         </div>
       </div>

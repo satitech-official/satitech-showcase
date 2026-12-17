@@ -104,13 +104,13 @@ const services = [
 ];
 
 export const siteConfig = {
-  name: "Sati Tech",
-  legalName: "Sati Tech Pvt. Ltd.",
-  shortName: "SATI TECH",
+  name: "Maa Sati Tech",
+  legalName: "Maa Sati Tech Pvt. Ltd.",
+  shortName: "MAA SATI TECH",
   tagline: "Code. Create. Elevate.",
   positioning: "Creative Technology Studio",
   description:
-    "Sati Tech designs and develops modern websites, e-commerce experiences and digital systems that help businesses build trust, convert visitors and grow online.",
+    "Maa Sati Tech designs and develops modern websites, e-commerce experiences and digital systems that help businesses build trust, convert visitors and grow online.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.satitechnologies.com",
   websiteDisplay: "www.satitechnologies.com",
   githubOrg: "satitech-official",
@@ -118,8 +118,8 @@ export const siteConfig = {
   instagramUrl,
   facebookUrl,
   location: "India",
-  logo: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/brand/sati-tech-logo.jpeg`,
-  ogImage: "/og.webp",
+  logo: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/brand/maa-sati-tech.png`,
+
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919131043573",
   whatsappDisplay: "+91 91310 43573",
   contactNumbers: [
@@ -149,10 +149,10 @@ export const siteConfig = {
   ],
 };
 
-export function createWhatsAppUrl(message = "Hello Sati Tech, I explored your portfolio and I'm interested in discussing a website/project for my business.") {
+export function createWhatsAppUrl(message = "Hello Maa Sati Tech, I explored your portfolio and I'm interested in discussing a website/project for my business.") {
   const configuredDigits = String(siteConfig.whatsappNumber || "9131043573").replace(/\D/g, "");
   const digits = configuredDigits.length === 10 ? `91${configuredDigits}` : configuredDigits;
-  const safeMessage = String(message || "Hello Sati Tech, I'd like to discuss a project.").trim();
+  const safeMessage = String(message || "Hello Maa Sati Tech, I'd like to discuss a project.").trim();
   return `https://wa.me/${digits}?text=${encodeURIComponent(safeMessage)}`;
 }
 

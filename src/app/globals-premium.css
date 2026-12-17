@@ -36,7 +36,7 @@ body header button { color: var(--premium-ink) !important; }
 body header button,
 body header a.grid { border-color: rgba(23, 33, 43, .12) !important; background: var(--premium-surface) !important; }
 body header .action-primary { background: var(--premium-coral) !important; color: #fff !important; }
-body header a[aria-label="Sati Tech home"] .text-white { color: var(--premium-ink) !important; }
+body header a[aria-label="Maa Sati Tech home"] .text-white { color: var(--premium-ink) !important; }
 body .mobile-menu-panel { background: var(--premium-surface) !important; color: var(--premium-ink) !important; }
 body .mobile-menu-native { position: relative; }
 body .mobile-menu-native > summary { cursor: pointer; list-style: none; }

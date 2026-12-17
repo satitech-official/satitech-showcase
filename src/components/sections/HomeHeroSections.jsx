@@ -21,7 +21,7 @@ export function HeroProjectConstellation({ projects, reduceMotion }) {
   ];
 
   return (
-    <div className="absolute inset-0 overflow-hidden p-8" aria-label="Animated previews of real Sati Tech projects">
+    <div className="absolute inset-0 overflow-hidden p-8" aria-label="Animated previews of real Maa Sati Tech projects">
       <div className="absolute inset-[12%] rounded-full border border-cyan-300/20" aria-hidden="true" />
       <div className="absolute inset-[23%] rounded-full border border-violet-300/20" aria-hidden="true" />
       {projects.slice(0, 3).map((project, index) => (
@@ -88,7 +88,7 @@ export function Hero({ projects }) {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
           >
-            SATI TECH / CREATIVE TECHNOLOGY STUDIO
+            MAA SATI TECH / CREATIVE TECHNOLOGY STUDIO
           </motion.div>
 
           <motion.h1
@@ -129,7 +129,7 @@ export function Hero({ projects }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.22 }}
           >
-            Sati Tech designs and develops modern websites, e-commerce experiences and digital systems that help businesses build trust, convert visitors and grow online.
+            Maa Sati Tech designs and develops modern websites, e-commerce experiences and digital systems that help businesses build trust, convert visitors and grow online.
           </motion.p>
 
           <motion.div
@@ -238,7 +238,7 @@ export function LiveProjectStream({ projects }) {
           <p className="eyebrow-label text-cyan-300">Live image stream</p>
           <h2 id="live-project-stream-title" className="mt-4 text-[clamp(1.8rem,4vw,3.8rem)] font-black uppercase leading-[0.88] tracking-[-0.075em] text-white">Projects 01–06.<br /><span className="text-gradient-tech">Real GitHub project visuals.</span></h2>
         </div>
-        <p className="max-w-md text-sm leading-6 text-slate-400">Six unique local captures from Sati Tech’s public repository portfolio, moving in real time and linked to each project.</p>
+        <p className="max-w-md text-sm leading-6 text-slate-400">Six unique local captures from Maa Sati Tech’s public repository portfolio, moving in real time and linked to each project.</p>
       </div>
 
       <div className="live-project-viewport">
@@ -285,7 +285,7 @@ export function FeaturedWork({ projects }) {
   return (
     <section id="selected-work" className="section-shell py-16 sm:py-24">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-        <SectionIntro eyebrow="Selected work" title="Projects 01–06, shown with their real images." text="Six GitHub-backed Sati Tech projects, each using a unique local repository capture with animated image depth, transparent source access and verified live links where available." />
+        <SectionIntro eyebrow="Selected work" title="Projects 01–06, shown with their real images." text="Six GitHub-backed Maa Sati Tech projects, each using a unique local repository capture with animated image depth, transparent source access and verified live links where available." />
         <Link href="/work" className="mb-8 inline-flex items-center gap-2 rounded-full border border-black/10 bg-white px-4 py-3 text-xs font-black uppercase tracking-[0.14em] text-neutral-950 transition hover:bg-[#151515] hover:text-white sm:mb-12">
           Open project explorer <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
         </Link>

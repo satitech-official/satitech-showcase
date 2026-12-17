@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata = {
   title: "Studio",
-  description: "Sati Tech is a focused digital studio for considered websites, e-commerce and modern brand experiences.",
+  description: "Maa Sati Tech is a focused digital studio for considered websites, e-commerce and modern brand experiences.",
   alternates: { canonical: "/about" },
 };
 
@@ -23,7 +23,7 @@ export default function AboutPage() {
           <h1>A focused digital partner for your next move.</h1>
         </div>
         <div className="studio-page-intro">
-          <p>Sati Tech creates refined websites and digital experiences for businesses that want to look credible, feel current and make it easier for customers to take action.</p>
+          <p>Maa Sati Tech creates refined websites and digital experiences for businesses that want to look credible, feel current and make it easier for customers to take action.</p>
           <div className="studio-page-actions">
             <Link href="/work" className="studio-link-button">View selected work <ArrowUpRight className="h-4 w-4" aria-hidden="true" /></Link>
             <Link href="/contact" className="studio-link-button studio-link-button--quiet">Start a conversation <ArrowUpRight className="h-4 w-4" aria-hidden="true" /></Link>
@@ -31,7 +31,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="studio-stat-row" aria-label="Sati Tech highlights">
+      <section className="studio-stat-row" aria-label="Maa Sati Tech highlights">
         {siteConfig.stats.map((stat) => (
           <article key={stat.label}>
             <strong>{stat.value}</strong>

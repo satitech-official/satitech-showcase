@@ -21,7 +21,7 @@ export function SectionIntro({ eyebrow, title, text, align = "left" }) {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
       >
-        <p className="eyebrow-label text-[#4C5CFF]">Sati / {eyebrow}</p>
+        <p className="eyebrow-label text-[#4C5CFF]">Maa Sati Tech / {eyebrow}</p>
         <span className="hidden h-px flex-1 bg-black/10 sm:block" />
       </motion.div>
       <motion.h2

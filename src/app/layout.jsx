@@ -2,8 +2,9 @@ import "./globals.css";
 import LayoutShell from "@/components/layout/LayoutShell";
 import { siteConfig } from "@/config/site";
 
+const logoUrl = new URL(siteConfig.logo, process.env.GITHUB_PAGES === "true" ? "https://satitech-official.github.io" : siteConfig.url).href;
 const sameAs = Object.values(siteConfig.socials).filter(Boolean);
-const title = "Sati Tech — Quietly Distinctive Digital Work";
+const title = "Maa Sati Tech — Quietly Distinctive Digital Work";
 const description = siteConfig.description;
 
 export const metadata = {
@@ -11,12 +12,12 @@ export const metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: title,
-    template: "%s — Sati Tech",
+    template: "%s — Maa Sati Tech",
   },
   description,
   keywords: [
-    "Sati Tech",
-    "Sati Technologies",
+    "Maa Sati Tech",
+    "Maa Sati Technologies",
     "web development agency India",
     "business website development",
     "e-commerce website design",
@@ -42,10 +43,10 @@ export const metadata = {
     description,
     images: [
       {
-        url: siteConfig.ogImage,
-        width: 1731,
-        height: 909,
-        alt: "Sati Tech — We build digital experiences that move businesses forward",
+        url: logoUrl,
+        width: 1254,
+        height: 1254,
+        alt: "Maa Sati Tech Pvt. Ltd. logo",
       },
     ],
   },
@@ -53,7 +54,7 @@ export const metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: [siteConfig.ogImage],
+    images: [logoUrl],
   },
   robots: {
     index: true,
@@ -74,7 +75,7 @@ const organizationJsonLd = {
   alternateName: siteConfig.name,
   url: siteConfig.url,
   slogan: siteConfig.tagline,
-  logo: `${siteConfig.url}${siteConfig.logo}`,
+  logo: logoUrl,
   sameAs,
   email: siteConfig.contactEmail,
   contactPoint: siteConfig.contactNumbers.map((contact) => ({

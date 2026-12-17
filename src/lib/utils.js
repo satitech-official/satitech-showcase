@@ -49,7 +49,7 @@ export function absoluteUrl(path = "/", base = "") {
   }
 }
 
-export function getInitials(title = "Sati Tech") {
+export function getInitials(title = "Maa Sati Tech") {
   return title
     .split(/\s+/)
     .filter(Boolean)

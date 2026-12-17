@@ -51,8 +51,8 @@ body:has(.studio-home) header a.grid {
 }
 body:has(.site-content--editorial) header .action-primary,
 body:has(.studio-home) header .action-primary { background: var(--page-blue) !important; color: white !important; }
-body:has(.site-content--editorial) header a[aria-label="Sati Tech home"] .text-white,
-body:has(.studio-home) header a[aria-label="Sati Tech home"] .text-white { color: var(--page-ink) !important; }
+body:has(.site-content--editorial) header a[aria-label="Maa Sati Tech home"] .text-white,
+body:has(.studio-home) header a[aria-label="Maa Sati Tech home"] .text-white { color: var(--page-ink) !important; }
 
 .site-content--editorial { min-height: 74vh; background: radial-gradient(circle at 92% 10%,rgba(49,82,239,.10),transparent 24rem),linear-gradient(180deg,#f7f4ed 0%,#f1eee7 100%); }
 .site-content--editorial .section-shell { width: min(100% - 2rem, 1360px); }

@@ -4,7 +4,7 @@ import { createWhatsAppUrl, siteConfig } from "@/config/site";
 
 export const metadata = {
   title: "Services",
-  description: "Sati Tech services include business website development, e-commerce stores, UI/UX design, SEO growth foundations and website support.",
+  description: "Maa Sati Tech services include business website development, e-commerce stores, UI/UX design, SEO growth foundations and website support.",
   alternates: { canonical: "/services" },
 };
 
@@ -17,9 +17,9 @@ export default function ServicesPage() {
         <p>Choose the direction that fits your next step. Every engagement is designed around clarity, quality and a result you can use.</p>
       </section>
 
-      <section className="service-page-list" aria-label="Sati Tech services">
+      <section className="service-page-list" aria-label="Maa Sati Tech services">
         {siteConfig.services.map((service) => {
-          const message = `Hello Sati Tech, I'm interested in your ${service.title} service. I'd like to discuss my requirements.`;
+          const message = `Hello Maa Sati Tech, I'm interested in your ${service.title} service. I'd like to discuss my requirements.`;
           return (
             <article key={service.id} id={service.id} className="service-page-card">
               <div className="service-page-card-number">{service.number}</div>

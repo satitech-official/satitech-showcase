@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
   if (!project) {
     return {
       title: "Project not found",
-      description: "This Sati Tech project could not be found.",
+      description: "This Maa Sati Tech project could not be found.",
     };
   }
 
@@ -27,14 +27,14 @@ export async function generateMetadata({ params }) {
     description: truncate(project.summary || project.description, 155),
     alternates: { canonical: `/work/${project.slug}` },
     openGraph: {
-      title: `${project.title} — Sati Tech Project`,
+      title: `${project.title} — Maa Sati Tech Project`,
       description: truncate(project.summary || project.description, 155),
       url: `${siteConfig.url}/work/${project.slug}`,
       images: [{ url: project.image, alt: project.imageAlt }],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${project.title} — Sati Tech Project`,
+      title: `${project.title} — Maa Sati Tech Project`,
       description: truncate(project.summary || project.description, 155),
       images: [project.image],
     },

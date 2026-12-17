@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 export default function Header({ openCommand }) {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
-  const startMessage = "Hello Sati Tech, I explored your portfolio and I'm interested in discussing a website/project for my business.";
+  const startMessage = "Hello Maa Sati Tech, I explored your portfolio and I'm interested in discussing a website/project for my business.";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -31,7 +31,7 @@ export default function Header({ openCommand }) {
             : "border-black/[0.06] bg-white/[0.48] py-2.5 backdrop-blur-lg",
         )}
       >
-        <Link href="/" className="group rounded-full transition-transform duration-300 hover:-rotate-1" aria-label="Sati Tech home">
+        <Link href="/" className="group rounded-full transition-transform duration-300 hover:-rotate-1" aria-label="Maa Sati Tech home">
           <BrandMark size={44} priority showWordmark className="max-w-[14rem]" />
         </Link>
 
@@ -70,7 +70,7 @@ export default function Header({ openCommand }) {
             target="_blank"
             rel="noreferrer noopener"
             className="grid h-10 w-10 place-items-center rounded-full border border-black/10 bg-white/70 text-neutral-800 transition hover:border-[#4C5CFF]/40 hover:text-[#4C5CFF]"
-            aria-label="Open Sati Tech GitHub"
+            aria-label="Open Maa Sati Tech GitHub"
             data-cursor="OPEN ↗"
           >
             <GitHubIcon className="h-4.5 w-4.5" />

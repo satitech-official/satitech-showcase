@@ -70,13 +70,13 @@ function WorkCard({ project, index, priority = false }) {
 export default function StudioHomepage({ projects = [], featuredProjects = [] }) {
   const featured = (featuredProjects.length ? featuredProjects : projects).slice(0, 4);
   const [lead, ...selected] = featured;
-  const startHref = createWhatsAppUrl("Hello Sati Tech, I would like to discuss a website or digital project for my business.");
+  const startHref = createWhatsAppUrl("Hello Maa Sati Tech, I would like to discuss a website or digital project for my business.");
 
   return (
     <main className="premium-home">
       <section className="premium-hero">
         <div className="premium-hero-copy">
-          <p className="premium-eyebrow"><i /> Sati Tech / creative technology studio</p>
+          <p className="premium-eyebrow"><i /> Maa Sati Tech / creative technology studio</p>
           <h1>Websites built to<br /><em>move business forward.</em></h1>
           <p className="premium-hero-intro">Clear strategy, distinctive design and reliable development for businesses that need a credible, high-performing website on every screen.</p>
           <div className="premium-hero-actions">
@@ -101,7 +101,7 @@ export default function StudioHomepage({ projects = [], featuredProjects = [] })
         ) : null}
       </section>
 
-      <section className="premium-standards" aria-label="Sati Tech design principles">
+      <section className="premium-standards" aria-label="Maa Sati Tech design principles">
         <span>Clear positioning</span><i /> <span>Useful motion</span><i /> <span>Responsive detail</span><i /> <span>Built to perform</span>
       </section>
 

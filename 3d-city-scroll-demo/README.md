@@ -1,6 +1,6 @@
 # Citywise 3D Scroll Concept
 
-A fresh capability demo created by Sati Technologies for a city-wise landing-page brief.
+A fresh capability demo created by Maa Sati Tech for a city-wise landing-page brief.
 
 ## Interaction
 

@@ -106,7 +106,7 @@ function WorkExplorerView({ projects = [], facets = {}, initialCategory = "All",
         ) : (
           <div className="rounded-[2rem] border border-black/10 bg-white p-8 text-center">
             <p className="text-2xl font-black uppercase tracking-[-0.06em] text-neutral-950">No projects match this filter.</p>
-            <p className="mx-auto mt-3 max-w-lg text-sm leading-6 text-neutral-600">Try a different business type, technology or search term. You can also ask Sati Tech for a similar custom project.</p>
+            <p className="mx-auto mt-3 max-w-lg text-sm leading-6 text-neutral-600">Try a different business type, technology or search term. You can also ask Maa Sati Tech for a similar custom project.</p>
             <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
               <Link href="/work" className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#151515] px-5 text-xs font-black uppercase tracking-[0.14em] text-white">Reset filters</Link>
               <a href={createWhatsAppUrl()} target="_blank" rel="noreferrer noopener" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-black/10 bg-[#CFFF72] px-5 text-xs font-black uppercase tracking-[0.14em] text-neutral-950" data-cursor="OPEN ↗">Discuss a project <ArrowUpRight className="h-4 w-4" aria-hidden="true" /></a>

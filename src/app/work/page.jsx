@@ -3,7 +3,7 @@ import { getProjectFacets, getProjects } from "@/lib/github";
 
 export const metadata = {
   title: "Work",
-  description: "Explore Sati Tech public projects dynamically loaded from GitHub with filters for industries, services and technologies.",
+  description: "Explore Maa Sati Tech public projects dynamically loaded from GitHub with filters for industries, services and technologies.",
   alternates: { canonical: "/work" },
 };
 

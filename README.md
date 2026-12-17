@@ -1,21 +1,21 @@
-# Sati Tech — Digital Experiences That Move Businesses Forward
+# Maa Sati Tech — Digital Experiences That Move Businesses Forward
 
 ## Portfolio Preview
 
 <p align="center">
   <a href="https://satitech-official.github.io/satitech-showcase/">
-    <img src="https://raw.githubusercontent.com/satitech-official/satitech-showcase/main/public/og.webp" alt="Sati Tech portfolio preview" width="960" />
+    <img src="https://raw.githubusercontent.com/satitech-official/satitech-showcase/main/public/brand/maa-sati-tech.png" alt="Maa Sati Tech portfolio preview" width="960" />
   </a>
 </p>
 
-Production-ready portfolio for **Sati Tech Pvt. Ltd.** built by merging the strongest architecture, interaction and content systems from the two supplied projects.
+Production-ready portfolio for **Maa Sati Tech Pvt. Ltd.** built by merging the strongest architecture, interaction and content systems from the two supplied projects.
 
 ## Highlights
 
 - Next.js App Router with JavaScript / JSX application code
 - **SATI ORBIT** interactive Three.js / React Three Fiber hero
 - Reduced-motion, touch-device and WebGL fallbacks
-- Real Sati Tech logo sourced from the company website
+- Real Maa Sati Tech logo supplied by the company
 - Live public repositories from `satitech-official`
 - Stable curated GitHub fallback data when the API is unavailable
 - Centralized live URL verification and project media resolution

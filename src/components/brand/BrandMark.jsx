@@ -19,7 +19,7 @@ export default function BrandMark({ size = 48, className = "", priority = false,
         ) : (
           <Image
             src={siteConfig.logo}
-            alt="Sati Tech Pvt. Ltd. logo"
+            alt="Maa Sati Tech Pvt. Ltd. logo"
             fill
             priority={priority}
             sizes={`${size}px`}
@@ -30,7 +30,7 @@ export default function BrandMark({ size = 48, className = "", priority = false,
       </span>
       {showWordmark ? (
         <span className="hidden min-w-0 leading-none sm:block">
-          <span className="block truncate text-[0.8rem] font-extrabold tracking-[-0.035em]">SATI TECH</span>
+          <span className="block truncate text-[0.8rem] font-extrabold tracking-[-0.035em]">MAA SATI TECH</span>
           <span className="mt-1 block truncate text-[0.5rem] font-bold uppercase tracking-[0.17em] text-neutral-500">Creative Technology Studio</span>
         </span>
       ) : null}
